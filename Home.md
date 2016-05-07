@@ -1,1 +1,1 @@
-Welcome to the nodercms wiki!
+[Windows 下安装 NoderCMS 教程](http://www.nodercms.com/help/installation/windows-xia-an-zhuang-nodercms-jiao-cheng)
